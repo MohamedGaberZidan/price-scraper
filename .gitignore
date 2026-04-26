@@ -5,5 +5,5 @@ venv/
 .env
 *.xlsx
 *.csv
-*.txt
+run_log.txt
 .DS_Store
